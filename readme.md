@@ -67,9 +67,3 @@ flowchart LR
 3. Import your sanitized `blueprint.json` into **Make.com**.
 4. Connect your own **Google Sheets**, **Google Drive**, **Cloudinary**, **YouTube**, and **Instagram Business** accounts.
 5. Set the schedule timer, save the scenario (`Ctrl+S`), and toggle it **ON**.
-
----
-
-## Security Note
-
-Do **not** commit API keys, OAuth tokens, Cloudinary credentials, or private Google Sheet / Drive IDs to this repository.
